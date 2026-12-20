@@ -9,7 +9,7 @@ Use the `@accordproject/concerto-core` JavaScript API to load Concerto models (`
 
 Before running the code examples below, make sure you have:
 
-- **Node.js 22.x or later** (required by Concerto 4.0+) and **npm**. You can verify your installation in a terminal:
+- **Node.js 18 or later** (the Concerto project tests on Node 22 and 24) and **npm**. You can verify your installation in a terminal:
 
 ```bash
 node --version
@@ -34,7 +34,7 @@ npm init -y
 npm install @accordproject/concerto-core --save
 ```
 
-> **Note:** All Concerto models in Concerto 4.0+ use **strict mode** by default, which requires versioned namespaces (for example, `namespace org.acme.address@1.0.0`).
+> **Note:** Starting in Concerto 4.0 (and continuing in 5.x), Concerto models use **strict mode** by default, which requires versioned namespaces (for example, `namespace org.acme.address@1.0.0`). The examples below were verified with `@accordproject/concerto-core` v5.2.1.
 
 ## Validating JSON Data Using a Model
 
